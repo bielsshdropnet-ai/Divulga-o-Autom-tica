@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <title>DROPNET | Divulgação automática</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="logo">D</div><div><h1>DROPNET</h1><p>Central de divulgação</p></div></header>
+    <section id="login" class="panel">
+      <h2>Acesso administrativo</h2>
+      <label>E-mail<input id="email" type="email" autocomplete="username" placeholder="seu@email.com"></label>
+      <label>Senha<input id="password" type="password" autocomplete="current-password" placeholder="Sua senha"></label>
+      <button id="loginBtn">Entrar</button><p id="loginStatus" class="status"></p>
+    </section>
+    <section id="dashboard" class="hidden">
+      <div class="topline"><div><h2>Publicar teste grátis</h2><p>Envie um aviso aos canais Telegram configurados.</p></div><button id="logoutBtn" class="secondary">Sair</button></div>
+      <div class="panel">
+        <label>Mensagem<textarea id="message" rows="5">🎁 TESTE GRÁTIS DROPNET VPN!
+
+Quer conhecer nossos serviços? Solicite seu teste grátis e experimente a DROPNET VPN.
+
+📲 Baixe nosso aplicativo: [LINK DA PLAY STORE]</textarea></label>
+        <label>Link do aplicativo (opcional)<input id="appLink" type="url" placeholder="https://play.google.com/store/apps/details?id=..."></label>
+        <button id="sendBtn">Enviar teste grátis agora</button>
+        <p id="sendStatus" class="status"></p>
+      </div>
+      <div class="panel"><h3>Destinos Telegram</h3><p class="muted">Cadastre o @canal ou ID do grupo. O bot precisa ser administrador e ter permissão para publicar.</p>
+        <div class="inline"><input id="destination" placeholder="@meucanal ou -1001234567890"><button id="addBtn" class="secondary">Adicionar</button></div>
+        <ul id="destinations"></ul>
+      </div>
+      <div class="panel"><h3>Últimos envios</h3><ul id="history"></ul></div>
+      <p class="notice">WhatsApp: o envio automático para grupos existentes não é oferecido pela API oficial padrão. Não conecte seu WhatsApp por ferramentas não oficiais que possam bloquear sua conta.</p>
+    </section>
+    <footer>© DROPNET · Painel administrativo</footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
