@@ -1,0 +1,5 @@
+
+window.DROPNET_CONFIG = {
+  SUPABASE_URL: "https://sgpqepunkkxgdioaifov.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_G5kuwPW3jExXRACeDRXUAQ_cxTgbRj6"
+};
